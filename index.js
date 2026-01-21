@@ -10,7 +10,7 @@ const ROLE_ID = process.env.ROLE_ID;
 app.use(express.json());
 
 app.get('/', (req, res) => {
-    res.send('Numeloth Auth API is Working!');
+    res.send('Supreme Legens Auth API is Working!');
 });
 
 app.get('/check-auth', async (req, res) => {
